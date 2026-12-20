@@ -211,3 +211,8 @@ p{margin:0}
 
 /* 中文页：eyebrow 不做大写转换，避免 macOS 被写成 MACOS */
 html[lang^="zh"] .eyebrow{text-transform:none;letter-spacing:.08em}
+
+/* ICP 备案信息 */
+.beian{margin-top:12px;font-size:12px;color:var(--muted)}
+.beian a{color:var(--muted);text-decoration:none}
+.beian a:hover{text-decoration:underline}
