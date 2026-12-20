@@ -13,7 +13,7 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ai.cygnusyang.top/"/>
   </url>
   <url>
-    <loc>https://ai.cygnusyang.top/zh</loc>
+    <loc>https://ai.cygnusyang.top/zh.html</loc>
     <lastmod>2026-11-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -24,13 +24,13 @@
 
   <!-- 定价与关于 -->
   <url>
-    <loc>https://ai.cygnusyang.top/pricing</loc>
+    <loc>https://ai.cygnusyang.top/pricing.html</loc>
     <lastmod>2026-11-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ai.cygnusyang.top/about</loc>
+    <loc>https://ai.cygnusyang.top/about.html</loc>
     <lastmod>2026-11-06</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
@@ -84,7 +84,7 @@
        旧路径只剩跳转存根，不再登记。法务页（/bitcoffer/privacy、/bitcoffer/privacy-zh）仍在下方单独登记。 -->
   <!-- 法律页：可索引，但不给权重 -->
   <url>
-    <loc>https://ai.cygnusyang.top/privacy</loc>
+    <loc>https://ai.cygnusyang.top/privacy.html</loc>
     <lastmod>2026-11-13</lastmod>
     <priority>0.2</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://ai.cygnusyang.top/privacy"/>
@@ -92,7 +92,7 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ai.cygnusyang.top/privacy"/>
   </url>
   <url>
-    <loc>https://ai.cygnusyang.top/privacy-zh</loc>
+    <loc>https://ai.cygnusyang.top/privacy-zh.html</loc>
     <lastmod>2026-11-13</lastmod>
     <priority>0.2</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://ai.cygnusyang.top/privacy"/>
@@ -100,7 +100,7 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ai.cygnusyang.top/privacy"/>
   </url>
   <url>
-    <loc>https://ai.cygnusyang.top/terms</loc>
+    <loc>https://ai.cygnusyang.top/terms.html</loc>
     <lastmod>2026-11-06</lastmod>
     <priority>0.2</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://ai.cygnusyang.top/terms"/>
@@ -108,7 +108,7 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ai.cygnusyang.top/terms"/>
   </url>
   <url>
-    <loc>https://ai.cygnusyang.top/terms-zh</loc>
+    <loc>https://ai.cygnusyang.top/terms-zh.html</loc>
     <lastmod>2026-11-14</lastmod>
     <priority>0.2</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://ai.cygnusyang.top/terms"/>
@@ -116,7 +116,7 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ai.cygnusyang.top/terms"/>
   </url>
   <url>
-    <loc>https://ai.cygnusyang.top/refund</loc>
+    <loc>https://ai.cygnusyang.top/refund.html</loc>
     <lastmod>2026-11-06</lastmod>
     <priority>0.2</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://ai.cygnusyang.top/refund"/>
@@ -124,7 +124,7 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ai.cygnusyang.top/refund"/>
   </url>
   <url>
-    <loc>https://ai.cygnusyang.top/refund-zh</loc>
+    <loc>https://ai.cygnusyang.top/refund-zh.html</loc>
     <lastmod>2026-11-14</lastmod>
     <priority>0.2</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://ai.cygnusyang.top/refund"/>
@@ -132,7 +132,7 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ai.cygnusyang.top/refund"/>
   </url>
   <url>
-    <loc>https://ai.cygnusyang.top/peakgo/privacy</loc>
+    <loc>https://ai.cygnusyang.top/peakgo/privacy.html</loc>
     <lastmod>2026-11-13</lastmod>
     <priority>0.2</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://ai.cygnusyang.top/peakgo/privacy"/>
@@ -140,7 +140,7 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ai.cygnusyang.top/peakgo/privacy"/>
   </url>
   <url>
-    <loc>https://ai.cygnusyang.top/peakgo/privacy-zh</loc>
+    <loc>https://ai.cygnusyang.top/peakgo/privacy-zh.html</loc>
     <lastmod>2026-11-13</lastmod>
     <priority>0.2</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://ai.cygnusyang.top/peakgo/privacy"/>
@@ -148,7 +148,7 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ai.cygnusyang.top/peakgo/privacy"/>
   </url>
   <url>
-    <loc>https://ai.cygnusyang.top/peakgo/terms</loc>
+    <loc>https://ai.cygnusyang.top/peakgo/terms.html</loc>
     <lastmod>2026-11-14</lastmod>
     <priority>0.2</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://ai.cygnusyang.top/peakgo/terms"/>
@@ -156,7 +156,7 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ai.cygnusyang.top/peakgo/terms"/>
   </url>
   <url>
-    <loc>https://ai.cygnusyang.top/peakgo/terms-zh</loc>
+    <loc>https://ai.cygnusyang.top/peakgo/terms-zh.html</loc>
     <lastmod>2026-11-14</lastmod>
     <priority>0.2</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://ai.cygnusyang.top/peakgo/terms"/>
@@ -180,7 +180,7 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ai.cygnusyang.top/peakgo/support"/>
   </url>
   <url>
-    <loc>https://ai.cygnusyang.top/bitcoffer/privacy</loc>
+    <loc>https://ai.cygnusyang.top/bitcoffer/privacy.html</loc>
     <lastmod>2026-11-13</lastmod>
     <priority>0.2</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://ai.cygnusyang.top/bitcoffer/privacy"/>
@@ -188,7 +188,7 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ai.cygnusyang.top/bitcoffer/privacy"/>
   </url>
   <url>
-    <loc>https://ai.cygnusyang.top/bitcoffer/privacy-zh</loc>
+    <loc>https://ai.cygnusyang.top/bitcoffer/privacy-zh.html</loc>
     <lastmod>2026-11-13</lastmod>
     <priority>0.2</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://ai.cygnusyang.top/bitcoffer/privacy"/>
