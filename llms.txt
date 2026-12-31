@@ -6,7 +6,9 @@ Last updated 2026-11-10. No promises for features that have not shipped.
 
 ## Products
 
-### KaidoPlan — project planning workbench for AI projects (macOS 14+)
+### KaidoPlan — project management software for AI coding projects (macOS 14+)
+
+- **Value proposition**: Human aspiration. AI orchestration.
 
 - **Problem**: AI agents (Claude Code, Codex and similar) execute tasks one at a time, while the plan itself ends up scattered across chat history. KaidoPlan holds the WBS, dependencies, dates and progress in one plan that people and agents can inspect.
 - **Plan file**: the plan is a single local plain-JSON file with the `.kaido` extension (`formatVersion` 2). It can be read, written and validated.
