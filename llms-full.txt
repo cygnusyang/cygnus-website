@@ -1,6 +1,6 @@
-# From words to work — productivity tools that turn what AI can describe into work that actually gets done
+# Kaido — Human aspiration. Intelligence in action.
 
-> Independent macOS software by cygnus (https://github.com/cygnusyang). We make productivity tools that turn what AI can describe into work that actually gets done. This is a fact sheet, not marketing copy: it records only claims verifiable in the apps, their public repositories and the pages indexed in §4. Pricing below describes the direct-download channel; the Mac App Store builds are still in review.
+> Kaido is independent software by cygnus (https://github.com/cygnusyang), built around human purpose, meaningful outcomes, and autonomy and trust. This is a fact sheet, not marketing copy: it records only claims verifiable in the apps, their public repositories and the pages indexed in §4. Pricing below describes the direct-download channel; the Mac App Store builds are still in review.
 
 Last updated 2026-11-10. No promises for features that have not shipped.
 
@@ -8,7 +8,7 @@ Last updated 2026-11-10. No promises for features that have not shipped.
 
 ## 1. Positioning
 
-An AI agent can describe work; the state that work depends on — a project plan, or the credentials an agent needs — has to live somewhere real. These tools keep that state in files on the user's Mac and expose it to agents through MCP servers, so an agent can change real state instead of only describing it. Homepage: https://ai.cygnusyang.top/ (English) and https://ai.cygnusyang.top/zh (Chinese).
+Kaido builds software for the AI era that expands what people can achieve. KaidoPlan and Bitcoffer keep work-related state, such as project plans and credentials, locally on the user's Mac and offer AI agent integrations through MCP. Homepage: https://ai.cygnusyang.top/ (English) and https://ai.cygnusyang.top/zh (Chinese).
 
 ---
 

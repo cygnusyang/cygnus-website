@@ -1,6 +1,6 @@
-# From words to work — productivity tools that turn what AI can describe into work that actually gets done
+# Kaido — Human aspiration. Intelligence in action.
 
-> Independent macOS software by cygnus (https://github.com/cygnusyang). We make productivity tools that turn what AI can describe into work that actually gets done. This file records only facts verifiable in the apps, their public repositories and the pages linked below. Pricing below describes the direct-download channel; the Mac App Store builds are still in review.
+> Kaido is independent software by cygnus (https://github.com/cygnusyang), built around human purpose, meaningful outcomes, and autonomy and trust. This file records only facts verifiable in the apps, their public repositories and the pages linked below. Pricing below describes the direct-download channel; the Mac App Store builds are still in review.
 
 Last updated 2026-11-10. No promises for features that have not shipped.
 
